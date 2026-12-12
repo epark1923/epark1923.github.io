@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["DH4RK9VCXD.com.ericpark.MoneyTracker"],
+        "components": [
+          { "/": "/plaid", "comment": "Plaid OAuth return" },
+          { "/": "/plaid/*", "comment": "Plaid OAuth return" }
+        ]
+      }
+    ]
+  }
+}
